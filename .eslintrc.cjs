@@ -13,6 +13,11 @@ module.exports = {
     },
     overrides: [
         {
+            // <script> blocks inside .astro files are checked as part of the whole file
+            files: ["**/*.astro/*.js", "**/*.astro/*.ts"],
+            rules: { "prettier/prettier": "off" },
+        },
+        {
             files: ["*.astro"],
             parser: "astro-eslint-parser",
             parserOptions: {

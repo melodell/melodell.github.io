@@ -1,5 +1,5 @@
 :root {
-    // Colors
+    /* Colors */
     --white: #ffffff;
     --black: #000000;
     --gray: #16171c;
@@ -11,7 +11,7 @@
     --blue-3: #799feb;
     --blue-4: #9dbaf2;
 
-    // Sizes
+    /* Sizes */
     --page-width: 1100px;
 }
 
